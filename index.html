@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wall of Gardens</title>
+<meta name="description" content="The world's botanical gardens, zoos, herbaria and aquariums on one wall and one map, with their flower shows, festivals, free days and ways to take part. Free, works offline.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Wall of Gardens"><meta property="og:title" content="Wall of Gardens: the world's botanical gardens, zoos and herbaria">
+<meta property="og:description" content="The world's botanical gardens, zoos, herbaria and aquariums on one wall and one map, with their flower shows, festivals, free days and ways to take part. Free, works offline."><meta property="og:url" content="https://servantsofknowledge.github.io/wall-of-gardens/"><link rel="canonical" href="https://servantsofknowledge.github.io/wall-of-gardens/">
+<meta property="og:image" content="https://servantsofknowledge.github.io/wall-of-gardens/assets/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Wall of Gardens: a world map dotted with the gardens in the guide">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Wall of Gardens: the world's botanical gardens, zoos and herbaria"><meta name="twitter:description" content="The world's botanical gardens, zoos, herbaria and aquariums on one wall and one map, with their flower shows, festivals, free days and ways to take part. Free, works offline."><meta name="twitter:image" content="https://servantsofknowledge.github.io/wall-of-gardens/assets/og.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#3f6212">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header class="fbar">
+  <div class="brand">
+    <b><a class="home" href="#wall"><img class="lgm" src="assets/logo.svg" alt="" width="24" height="24"><span><span class="swap" aria-hidden="true">Wall</span><span class="visually-hidden">Wall</span> of Gardens</span></a></b>
+    <span class="bt">Botanical gardens, zoos and herbaria of the world</span>
+    <label class="find"><span class="visually-hidden">Search gardens, zoos, places and events</span><input type="search" id="q" placeholder="Search gardens, zoos, cities…" autocomplete="off"></label>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#wall">Wall</a><a href="#map">Map</a><a href="#events">Events</a><a href="#about">About</a>
+    <span class="tabx"><button type="button" id="surprise" aria-label="Surprise me">🎲 <span>Surprise me</span></button><button type="button" id="passport">Passport <small id="pcount">0</small></button></span>
+  </nav>
+  <div class="fb-l" id="kinds" role="group" aria-label="Kind of garden"></div>
+  <div class="places" id="places" role="group" aria-label="Find gardens by place">
+    <select id="f-country" aria-label="Country"></select><select id="f-state" aria-label="State or province"></select><select id="f-city" aria-label="City or town"></select>
+    <button type="button" class="fchip near" id="near-me">📍 Near me</button>
+    <select id="f-radius" aria-label="Distance from you" hidden><option value="5">within 5 km</option><option value="10">within 10 km</option><option value="25">within 25 km</option><option value="50">within 50 km</option><option value="100">within 100 km</option><option value="250">within 250 km</option></select>
+    <button type="button" class="fchip" id="f-clear" hidden>Clear place ×</button>
+    <span class="note" id="place-note" role="status"></span>
+  </div>
+</header>
+<p class="empty" id="loading" role="status">Opening the gardens…</p>
+
+<main class="view" id="wall" hidden>
+  <div class="top">
+    <h1>The world’s gardens and zoos, on one wall</h1>
+    <p class="sub">Botanical gardens, arboreta, herbaria and seed banks, zoos, aquariums and wildlife sanctuaries: the living collections of the world, with their flower shows, festivals, free days and projects anyone can join. Tap a box to open it.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="scroll-y"><div id="boxes"></div></div>
+</main>
+
+<main class="view" id="map" hidden>
+  <div class="mapbar">
+    <p class="sub" id="map-note"></p>
+    <label class="ws"><input type="checkbox" id="world-toggle" checked> Every garden, zoo, herbarium and aquarium on Wikidata</label>
+    <button type="button" class="near" id="near">📍 Gardens near me</button>
+  </div>
+  <div class="mapgrid">
+    <div class="mapwrap" id="mapwrap">
+      <svg id="svg" class="map" role="img" aria-label="World map of gardens"></svg>
+      <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zreset" aria-label="Show the whole world">⌂</button></div>
+      <div class="maphead" id="maphead" aria-live="polite"></div>
+      <div class="legend" id="legend"></div>
+      <div class="pop" id="pop" hidden></div>
+    </div>
+    <aside class="inview"><h5 id="inview-title">In view</h5><ol id="inview"></ol></aside>
+  </div>
+</main>
+
+<main class="view" id="events" hidden>
+  <div class="top">
+    <h1>When to visit</h1>
+    <p class="sub">Flower shows, festivals and days that come round every year, from this month on, then free days and ways to take part at any time. Months are the usual month: check the garden’s own page for this year’s dates.</p>
+  </div>
+  <div class="scroll-y"><div id="months"></div><h2 class="vh">Any time</h2><div id="anytime"></div></div>
+</main>
+
+<main class="view" id="about" hidden>
+  <div class="scroll-y prose">
+    <h1>About Wall of Gardens</h1>
+    <p>Botanical gardens, zoos, herbaria and aquariums keep living collections: the plants, animals, seeds and pressed specimens that tell us what lives on Earth, and help keep it alive. A zoo is a zoological garden, so here they share one wall. Most of them welcome everyone in some way: a free day, a late night, a festival, a talk, or a project you can join from home. This guide puts them on one wall and one map so that you can find them.</p>
+    <p>It is a sister of <a href="https://servantsofknowledge.github.io/wall-of-archives/">Wall of Archives</a>, <a href="https://servantsofknowledge.github.io/wall-of-galleries/">Wall of Galleries</a>, <a href="https://servantsofknowledge.github.io/wall-of-museums/">Wall of Museums</a> and <a href="https://servantsofknowledge.github.io/wall-of-libraries/">Wall of Libraries</a>, and is built the same way: free, no account, no ads, and it keeps working without internet after your first visit.</p>
+    <h2>Two layers</h2>
+    <p><b>The map</b> shows every botanical garden, arboretum, zoo, aquarium, herbarium and seed bank on Wikidata that has a location (herbaria without one take the point of the university or museum they belong to) (<span id="n-world"></span>), refreshed every week. <b>The wall</b> is a hand-picked list of <span id="n-wall"></span> gardens in <span id="n-countries"></span> countries, each with what it holds, one treasure to look for, and how to visit it.</p>
+    <h2>Can I trust it?</h2>
+    <p>Mostly, with care. Event months are the usual month, not this year’s dates, unless a date is shown, and that date was checked against the organiser’s own page. Free days, ticket rules and what is on display change: the garden’s own site is always the final word. Wikidata entries are added by volunteers, so some are misplaced, closed or duplicated.</p>
+    <h2>Who makes this</h2>
+    <p>This guide is made by <a href="https://servantsofknowledge.in/">Servants of Knowledge</a> (SOK), an Indian non-profit that digitises books and makes them openly available. Its focus is the printed heritage of India, in India’s own languages, scanned, processed and shared so that anyone can read, search and cite it.</p>
+    <p>Today SOK runs 15 scanners that it builds itself from open designs, and it digitises 10–15 lakh pages every month. It also develops the open tools that take a book from the scanner to the reader: Repub, which straightens each scan and runs text recognition on it, and Research Desk, its open library platform. Together they let a library that cannot staff several separate systems run the whole chain itself.</p>
+    <p>SOK works with libraries and institutions that hold books worth keeping. These include the Gandhi Bhavan libraries, the National Law School of India University (33,000+ books) and the Indian Academy of Sciences, as well as offline libraries gifted to science centres and trusts. SOK opens whatever Indian copyright law permits, and invites authors, their families and publishers to open more under Creative Commons licences.</p>
+    <p>The work began in 2015, when two independent digitisation efforts joined forces. Scanning started in 2018 at the Indian Academy of Sciences in Bengaluru, with early support from the Internet Archive. When COVID-19 cut off the supply of imported scanners, SOK began building its own. In 2024 it was incorporated as the Anubhava Mantapa Servants of Knowledge Association, a Section 8 non-profit company in India. The name is deliberate. Anubhava Mantapa was the assembly founded by the 12th-century social reformer Basava. It is often called India’s first parliament, and it was meant to transcend barriers of caste and gender and to open knowledge to everyone. SOK shares that aim.</p>
+    <p><i>Scanning is the new spinning.</i> If this guide is useful to you, please <a href="https://servantsofknowledge.in/">support Servants of Knowledge</a> so that we can keep scanning, and keep this guide free.</p>
+    <p>Conceived and built by <a href="https://omshivaprakash.github.io/">Omshivaprakash</a> for Servants of Knowledge.</p>
+    <h2>Open data</h2>
+    <p>The wall is open data under CC BY 4.0 in <code>data/gardens.json</code>. The world layer comes from Wikidata (CC0). Country outlines are Natural Earth (public domain).</p>
+    <h2>Add a garden</h2>
+    <p>Missing a garden, or an event? Add it on Wikidata and it will reach the map within a week, or open an issue or pull request on the project’s GitHub repository to add it to the wall.</p>
+  </div>
+</main>
+<footer class="sok"><span>A free project of <a href="https://servantsofknowledge.in/">Servants of Knowledge</a>: <i>Scanning is the new spinning.</i> Building India’s public library from the ground up.</span> <a class="give" href="https://servantsofknowledge.in/">♥ Support Servants of Knowledge</a></footer>
+</div>
+
+<dialog id="detail" aria-labelledby="d-name"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="detail-content"></div></dialog>
+<script src="geo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+name: world-gardens
+on:
+  schedule: [{ cron: '43 4 * * 1' }]   # UTC, weekly
+  push:
+    branches: [main]
+    paths: ['tools/world_gardens.py', 'tools/places.py', 'tools/photos.py', 'tools/logos.py', '.github/workflows/world-gardens.yml']
+  workflow_dispatch:
+permissions: { contents: write }
+# logos and world jobs both rewrite the logos: run them one at a time (only these two, so a queued run is never cancelled)
+concurrency: { group: data-writes, cancel-in-progress: false }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90  # a few hundred Wikidata queries; stop a stuck run well before the 6 h default
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }  # latest branch head, not the commit that queued this run
+      - run: python3 tools/world_gardens.py data/world-gardens.json
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install numpy && python3 tools/places.py data/world-gardens.json data/gardens.json
+        continue-on-error: true  # cities and states are extras: a failure here must not lose the refreshed map
+      - run: python3 tools/photos.py data/world-gardens.json data/gardens.json
+        continue-on-error: true  # photos are extras too
+      - run: pip install pillow && python3 tools/logos.py data/gardens.json
+        continue-on-error: true  # logos are extras too
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/world-gardens.json data/gardens.json assets/logos data/logos.json
+          git diff --cached --quiet || (git commit -m 'Refresh world gardens from Wikidata' && git pull --rebase -X theirs && git push)
