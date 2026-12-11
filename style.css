@@ -253,3 +253,7 @@ dialog:has(.photo.hero) .close { position: absolute; top: 12px; right: 12px; z-i
 .sok .give { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--accent); color: var(--bg); font-weight: 700; text-decoration: none; }
 .sok .give:hover { filter: brightness(1.1); }
 @media (max-width: 760px) { .sok { padding-block: 14px; } }
+/* phones scroll the whole page, so pin the footer to the bottom of the screen there too */
+@media (max-width: 760px) { .sok { position: sticky; bottom: 0; z-index: 5; background: var(--bg); margin-inline: calc(-1 * max(14px, env(safe-area-inset-left, 0px))); padding-inline: max(14px, env(safe-area-inset-left, 0px)); } }
+/* on phones the pinned footer keeps to one short row; the tagline is in About */
+@media (max-width: 760px) { .sok { flex-wrap: nowrap; padding-block: 8px max(8px, env(safe-area-inset-bottom, 0px)); font-size: 12.5px; } .sok .tagline { display: none; } .sok .give { min-height: 32px; padding: 0 11px; font-size: 12.5px; } }
