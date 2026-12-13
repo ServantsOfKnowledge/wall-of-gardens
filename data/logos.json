@@ -1,1 +1,182 @@
-{}
+{
+"ajcbibg": {
+"from": "https://bsi.gov.in/assets/frontend/img/apple-touch-icon.png",
+"src": "assets/logos/ajcbibg.png"
+},
+"arnold": {
+"from": "https://icons.duckduckgo.com/ip3/arboretum.harvard.edu.ico",
+"src": "assets/logos/arnold.png"
+},
+"artis": {
+"from": "https://www.artis.nl/assets/favicons/apple-touch-icon-1024x1024.png",
+"src": "assets/logos/artis.png"
+},
+"berlinzoo": {
+"from": "https://www.zoo-berlin.de/_assets/7c1778d71eaadb0570f77edd62846f2b/Icons/FavIcons/zoo/apple-touch-icon-1024x1024.png",
+"src": "assets/logos/berlinzoo.png"
+},
+"bgbm": {
+"from": "https://www.bgbm.org/sites/default/files/favicon-32x32_0.png",
+"src": "assets/logos/bgbm.png"
+},
+"butchart": {
+"from": "https://butchartgardens.com/wp-content/uploads/2024/05/site-icon-300x300.png",
+"src": "assets/logos/butchart.png"
+},
+"cal": {
+"from": "https://bsi.gov.in/assets/frontend/img/apple-touch-icon.png",
+"src": "assets/logos/cal.png"
+},
+"cdrs": {
+"from": "https://www.darwinfoundation.org/static/src/img/favicon.8085cb2f2400.ico",
+"src": "assets/logos/cdrs.ico"
+},
+"eden": {
+"from": "https://www.edenproject.com/themes/custom/numiko/favicons/apple-touch-icon.png?v=3",
+"src": "assets/logos/eden.png"
+},
+"gbtb": {
+"from": "https://www.gardensbythebay.com.sg/etc.clientlibs/gbb-2021/clientlibs/clientlib-site/resources/images/favicons/apple-touch-icon-180x180.png",
+"src": "assets/logos/gbtb.png"
+},
+"glasnevin": {
+"from": "https://icons.duckduckgo.com/ip3/botanicgardens.ie.ico",
+"src": "assets/logos/glasnevin.png"
+},
+"harvardherb": {
+"from": "https://icons.duckduckgo.com/ip3/huh.harvard.edu.ico",
+"src": "assets/logos/harvardherb.ico"
+},
+"healesville": {
+"from": "https://www.zoo.org.au/favicon/apple-touch-icon.png",
+"src": "assets/logos/healesville.png"
+},
+"herbierp": {
+"from": "https://icons.duckduckgo.com/ip3/www.mnhn.fr.ico",
+"src": "assets/logos/herbierp.png"
+},
+"jbb": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jard%C3%ADn_bot%C3%A1nico_de_Bogot%C3%A1_logo.svg/330px-Jard%C3%ADn_bot%C3%A1nico_de_Bogot%C3%A1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/jbb.png"
+},
+"jbrj": {
+"from": "https://www.gov.br/jbrj/apple-touch-icon.png",
+"src": "assets/logos/jbrj.png"
+},
+"jdp": {
+"from": "https://www.jardindesplantesdeparis.fr/sites/jdp/themes/custom/front/source/images/favicons/apple-touch-icon.png",
+"src": "assets/logos/jdp.png"
+},
+"jntbgri": {
+"from": "https://jntbgri.res.in/wp-content/uploads/2025/01/cropped-logos-e1681037517486-1-180x180.png",
+"src": "assets/logos/jntbgri.png"
+},
+"kew": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kew_Royal_Botanic_Gardens_logo.svg/330px-Kew_Royal_Botanic_Gardens_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/kew.png"
+},
+"kirstenbosch": {
+"from": "https://www.sanbi.org/wp-content/uploads/2018/03/cropped-sanbi-icon-1-180x180.png",
+"src": "assets/logos/kirstenbosch.png"
+},
+"koishikawa": {
+"from": "https://koishikawa-bg.jp/wp/wp-content/themes/koisikawa.wp/asset/images/favicon.ico",
+"src": "assets/logos/koishikawa.ico"
+},
+"leiden": {
+"from": "https://static.hortusleiden.nl/images/favicon/apple-touch-icon.png",
+"src": "assets/logos/leiden.png"
+},
+"linnaeus": {
+"from": "https://www.uu.se/images/18.8f4a58d179fad1fc83e8b/1623955821861/apple-icon-144x144.png",
+"src": "assets/logos/linnaeus.png"
+},
+"majorelle": {
+"from": "https://www.jardinmajorelle.com/wp-content/uploads/2024/01/cropped-logomajorelle-copie-180x180.png",
+"src": "assets/logos/majorelle.png"
+},
+"mobot": {
+"from": "https://icons.duckduckgo.com/ip3/www.missouribotanicalgarden.org.ico",
+"src": "assets/logos/mobot.ico"
+},
+"monterey": {
+"from": "https://www.montereybayaquarium.org/apple-touch-icon.png",
+"src": "assets/logos/monterey.png"
+},
+"msb": {
+"from": "https://icons.duckduckgo.com/ip3/www.kew.org.ico",
+"src": "assets/logos/msb.png"
+},
+"natzoo": {
+"from": "https://nationalzoo.si.edu/themes/custom/tailwind_nzp/favicon.ico",
+"src": "assets/logos/natzoo.ico"
+},
+"nybg": {
+"from": "https://www.nybg.org/content/uploads/2024/01/cropped-favicon-180x180.png",
+"src": "assets/logos/nybg.png"
+},
+"pandabase": {
+"from": "https://www.panda.org.cn/favicon.ico",
+"src": "assets/logos/pandabase.ico"
+},
+"peradeniya": {
+"from": "https://botanicgardens.gov.lk/wp-content/uploads/2021/08/cropped-favicon-32x32.png",
+"src": "assets/logos/peradeniya.png"
+},
+"rbge": {
+"from": "https://www.rbge.org.uk/dist/assets/_legacy/website/img/favicon/apple-touch-icon.png",
+"src": "assets/logos/rbge.png"
+},
+"rbgsyd": {
+"from": "https://www.botanicgardens.org.au/themes/custom/rbg/bgnsw-favicon.png",
+"src": "assets/logos/rbgsyd.png"
+},
+"rbgv": {
+"from": "https://www.rbg.vic.gov.au/apple-touch-icon.png",
+"src": "assets/logos/rbgv.png"
+},
+"sbg": {
+"from": "https://www.nparks.gov.sg/sbgfavicon.ico",
+"src": "assets/logos/sbg.ico"
+},
+"schonbrunn": {
+"from": "https://www.zoovienna.at/favicon-152.png",
+"src": "assets/logos/schonbrunn.png"
+},
+"sdzoo": {
+"from": "https://zoo.sandiegozoo.org/sites/default/files/favicon_3.ico",
+"src": "assets/logos/sdzoo.ico"
+},
+"sheldrick": {
+"from": "https://www.sheldrickwildlifetrust.org/media/favicons/apple-icon-180x180.png",
+"src": "assets/logos/sheldrick.png"
+},
+"svalbard": {
+"from": "https://nettsteder.regjeringen.no/wp-content/uploads/sites/539/2023/06/cropped-cropped-SeedVault_logo_90x90_eng_-180x180.png",
+"src": "assets/logos/svalbard.png"
+},
+"szoo": {
+"from": "https://www.mandai.com/etc/designs/wrs/clientlib-site/favicon/wrs/favicon-180.png",
+"src": "assets/logos/szoo.png"
+},
+"taronga": {
+"from": "https://www.taronga.org.au/contentassets/c62322dac59d484a81f1876005e1207f/taronga-zoo.png?format=png&width=360&height=360&quality=100&version=2&rmode=boxpad&hmac=106547182da3c8fa0ef05ffd91416fa548463c86033d6f35c666db2accbd5ab0",
+"src": "assets/logos/taronga.png"
+},
+"vandalur": {
+"from": "https://icons.duckduckgo.com/ip3/www.aazp.in.ico",
+"src": "assets/logos/vandalur.png"
+},
+"xtbg": {
+"from": "http://api.cas.cn/favicon/cas.ico",
+"src": "assets/logos/xtbg.ico"
+},
+"zealandia": {
+"from": "https://d1xuswh6q35c7x.cloudfront.net/static/e5bd0a78/images/favicon/apple-touch-icon.png",
+"src": "assets/logos/zealandia.png"
+},
+"zsl": {
+"from": "https://www.londonzoo.org/london/apple-touch-icon.png",
+"src": "assets/logos/zsl.png"
+}
+}
