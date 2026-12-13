@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths: ['tools/world_gardens.py', 'tools/places.py', 'tools/photos.py', 'tools/logos.py', '.github/workflows/world-gardens.yml']
-  workflow_dispatch:
+  workflow_dispatch:  # a push to the paths above also starts it (the first push to a new repo did not)
 permissions: { contents: write }
 # logos and world jobs both rewrite the logos: run them one at a time (only these two, so a queued run is never cancelled)
 concurrency: { group: data-writes, cancel-in-progress: false }
