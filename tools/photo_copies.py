@@ -11,7 +11,7 @@ import hashlib, html, io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image
 
 API = 'https://commons.wikimedia.org/w/api.php'
-UA = {'User-Agent': 'wall-of-guides-photos/1.0 (https://github.com/ServantsOfKnowledge)'}
+UA = {'User-Agent': 'wall-of-guides-photos/1.0 (https://github.com/servantsofknowledge)'}
 OUT, LIST, WIDTH = 'assets/photos', 'data/photos.json', 500
 
 
