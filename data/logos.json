@@ -31,6 +31,10 @@
 "from": "https://www.darwinfoundation.org/static/src/img/favicon.8085cb2f2400.ico",
 "src": "assets/logos/cdrs.ico"
 },
+"ecoparque": {
+"from": "https://icons.duckduckgo.com/ip3/buenosaires.gob.ar.ico",
+"src": "assets/logos/ecoparque.ico"
+},
 "eden": {
 "from": "https://www.edenproject.com/themes/custom/numiko/favicons/apple-touch-icon.png?v=3",
 "src": "assets/logos/eden.png"
@@ -82,6 +86,10 @@
 "koishikawa": {
 "from": "https://koishikawa-bg.jp/wp/wp-content/themes/koisikawa.wp/asset/images/favicon.ico",
 "src": "assets/logos/koishikawa.ico"
+},
+"lankester": {
+"from": "https://jbl.ucr.ac.cr/sites/all/themes/jblucr/favicon.ico",
+"src": "assets/logos/lankester.ico"
 },
 "leiden": {
 "from": "https://static.hortusleiden.nl/images/favicon/apple-touch-icon.png",
@@ -172,7 +180,7 @@
 "src": "assets/logos/xtbg.ico"
 },
 "zealandia": {
-"from": "https://d1xuswh6q35c7x.cloudfront.net/static/e5bd0a78/images/favicon/apple-touch-icon.png",
+"from": "https://d1xuswh6q35c7x.cloudfront.net/static/6b5622b9/images/favicon/apple-touch-icon.png",
 "src": "assets/logos/zealandia.png"
 },
 "zsl": {
