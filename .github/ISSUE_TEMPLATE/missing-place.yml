@@ -1,0 +1,32 @@
+name: Add a missing place
+description: Suggest a garden that should be on Wall of Gardens
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping Wall of Gardens grow. Only the place's public details are needed, so please don't share anything personal.
+  - type: input
+    id: name
+    attributes: { label: Name of the place }
+    validations: { required: true }
+  - type: input
+    id: city
+    attributes: { label: City, town or village }
+    validations: { required: true }
+  - type: input
+    id: country
+    attributes: { label: Country }
+    validations: { required: true }
+  - type: input
+    id: website
+    attributes: { label: Website (optional) }
+  - type: input
+    id: map
+    attributes:
+      label: Wikidata, OpenStreetMap or map link (optional)
+      description: Helps us put it in the right spot.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs on the wall (optional)
+      description: What can a visitor see or do there? Any events, free days or hidden treasures?
