@@ -364,8 +364,6 @@ function route() {
   const h = location.hash.slice(1) || 'wall', open = h.startsWith('a-') && h.slice(2);
   state.view = ['wall', 'map', 'events', 'about'].includes(h) ? h : state.view;
   for (const v of ['wall', 'map', 'events', 'about']) $(v).hidden = v !== state.view;
-  // the footer ends the page's scrolling content, instead of staying pinned to the bottom of the window
-  ($(state.view).querySelector('.scroll-y') || $(state.view)).append(document.querySelector('.sok'));
   for (const a of document.querySelectorAll('.tabs a')) a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + state.view);
   $('kinds').hidden = $('places').hidden = state.view === 'about';
   if (state.view === 'map' && !built) { buildMap(); dots(); }
